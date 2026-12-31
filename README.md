@@ -1,28 +1,26 @@
 # Travis Eric
 
-**AI-native engineering operations.**
+Builder & founder. I build AI-native engineering systems and self-hosted payment infrastructure, and publish what survives contact with real production work.
 
-I built an operating system for AI-native software development.
+## What I publish here
 
-I help technical founders map their agents, context, verification, and delivery into one inspectable system.
+### 1. Empirical AI Agent Reliability (living public log)
+AI models change every few months. Half of what people gatekeep gets absorbed by the next harness anyway. I publish the portable mechanisms that still beat frontier models in A/B tests -- and publicly retire what models catch up to.
 
-## Dated public proof
+- **[best-practices](https://github.com/Traviseric/best-practices)** — Claude Code plugin & tool-agnostic kit: blind-stranger verification (`common-sense`, `last-mile`), fail-open git guards, `definition-of-done`, `verification-gate`, `friction-audit`, offline Field Guides, and ten scar-first philosophy entries.
+- **[Living Log & Benchmarks](https://github.com/Traviseric/best-practices/blob/main/LOG.md)** — dated realizations, [A/B skill benchmarks against bare models](https://github.com/Traviseric/best-practices/blob/main/docs/receipts/2026-12-30-skill-benchmark.md), reversals, and retired rules.
+- **[instagram-os](https://github.com/Traviseric/instagram-os)** — autonomous social operating system with brand taste contracts, funnel guards, and publishing receipts.
+- **[pro-se-ai-toolkit](https://github.com/Traviseric/pro-se-ai-toolkit)** — citation-verification workflow for high-stakes filings.
 
-As of July 13, 2026:
+### 2. Sovereign & Agent-Native Payment Rails
+Protocol infrastructure that model upgrades make faster to build, never obsolete.
 
-- 16 projects in the public registry
-- 10 marked deployed in the registry
-- 16,091 commits in the dated snapshot
+- **[arxmint](https://github.com/Traviseric/arxmint)** — self-hosted Bitcoin, Lightning, Cashu ecash, and Fedimint payment infrastructure. Zero platform fees.
+- **[cashu-mint](https://github.com/Traviseric/cashu-mint)** — production TypeScript Cashu mint (NUT-00 through NUT-07, blind signatures, atomic swaps).
+- **[cashu-l402](https://github.com/Traviseric/cashu-l402)** — atomic Cashu ecash to Lightning L402 settlement bridge for agent micropayments.
+- **[openbazaar-ai](https://github.com/Traviseric/openbazaar-ai)** — open zero-fee marketplace for creators, freelancers, and agents.
 
-“Marked deployed” describes registry status only. It is not a claim about revenue, customers, reliability, or enterprise readiness.
+## Elsewhere
 
-## Work with me
-
-The first offer is an **AI Build System Audit**.
-
-- [Website](https://www.traviseric.com/)
-- [About](https://www.traviseric.com/about)
-- [Consulting](https://www.traviseric.com/consulting)
-- [LinkedIn](https://www.linkedin.com/in/tbergsgaard)
-- [X](https://x.com/TravisEric_)
-- [YouTube](https://www.youtube.com/@TravisEric)
+- [traviseric.com](https://www.traviseric.com/) · [Claude Code Kit](https://www.traviseric.com/claude-code) · [Field Guides](https://www.traviseric.com/field-guides) · [Consulting](https://www.traviseric.com/consulting)
+- [X](https://x.com/TravisEric_) · [YouTube](https://www.youtube.com/@TravisEric) · [LinkedIn](https://www.linkedin.com/in/tbergsgaard)
