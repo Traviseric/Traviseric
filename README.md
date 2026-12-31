@@ -8,6 +8,7 @@ Builder & founder. I build AI-native engineering systems and self-hosted payment
 AI models change every few months. Half of what people gatekeep gets absorbed by the next harness anyway. I publish the portable mechanisms that still beat frontier models in A/B tests -- and publicly retire what models catch up to.
 
 - **[best-practices](https://github.com/Traviseric/best-practices)** — Claude Code plugin & tool-agnostic kit: blind-stranger verification (`common-sense`, `last-mile`), fail-open git guards, `definition-of-done`, `verification-gate`, `friction-audit`, offline Field Guides, and ten scar-first philosophy entries.
+- **[ai-hedge-catalog](https://github.com/Traviseric/ai-hedge-catalog)** — taxonomy, zero-dependency CLI scanners (`hedge-scan`, `hedge-watch`, `verify-attribution`), and model-by-model tracker for silent AI code sabotage (fabricated `success: true`, default-off flags, self-locking validators, model-invented stops).
 - **[Living Log & Benchmarks](https://github.com/Traviseric/best-practices/blob/main/LOG.md)** — dated realizations, [A/B skill benchmarks against bare models](https://github.com/Traviseric/best-practices/blob/main/docs/receipts/2026-12-30-skill-benchmark.md), reversals, and retired rules.
 - **[instagram-os](https://github.com/Traviseric/instagram-os)** — autonomous social operating system with brand taste contracts, funnel guards, and publishing receipts.
 - **[pro-se-ai-toolkit](https://github.com/Traviseric/pro-se-ai-toolkit)** — citation-verification workflow for high-stakes filings.
